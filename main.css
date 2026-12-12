@@ -113,6 +113,12 @@ a:hover {
   gap: 8px;
 }
 
+.subscriber-note {
+  margin-top: 24px;
+  max-width: 45ch;
+  font-size: 0.9em;
+}
+
 .right-col {
   flex: 0.8;
 }
